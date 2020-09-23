@@ -1,0 +1,1 @@
+Here you will be able to find guidelines on how to update the package.
